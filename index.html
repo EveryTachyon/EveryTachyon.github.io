@@ -36,39 +36,88 @@
                 <a class="home-action-secondary" href="projects.html">See my work</a>
             </div>
             <span class="visually-hidden" aria-live="polite" data-copy-status></span>
-            <p class="page-kicker home-feature-kicker">Featured project</p>
+            <p class="page-kicker home-feature-kicker">Featured projects</p>
             <div class="featured-project-list">
                 <details class="entry featured-project musiccafe-project" open>
                     <summary><img class="project-app-icon" src="assets/musiccafe-icon.png" alt="MusicCafe app icon artwork"><span class="entry-name">MusicCafe</span><span class="entry-icon" aria-hidden="true"></span></summary>
                     <div class="entry-details">
-                        <p>MusicCafe is a personal Android music player I built with Kotlin and Jetpack Compose. It supports a local music library, imports from device storage and Google Drive, and offline playback.</p>
+                        <p>MusicCafe is a custom Android music player I developed with Kotlin and Jetpack Compose. Users can build a personal music library by importing songs from device storage or Google Drive through the Google Drive API. Imported music is stored locally for offline listening.</p>
+                        <p class="project-tech-label">Summary</p>
+                        <p>The goal was to create a customizable music player with a simple interface and convenient music management.</p>
                         <div class="project-gallery">
                             <figure>
                                 <button class="project-image-button" type="button" data-image-view aria-label="View song selection screenshot larger">
                                     <img src="assets/musiccafe-song-selection.png" alt="MusicCafe song selection screen with search and added songs">
                                 </button>
-                                <figcaption>Click to enlarge · Importing songs from device storage</figcaption>
                             </figure>
                             <figure>
                                 <button class="project-image-button" type="button" data-image-view aria-label="View library screenshot larger">
                                     <img src="assets/musiccafe-library.png" alt="MusicCafe library with saved songs and playlist creation">
                                 </button>
-                                <figcaption>Click to enlarge · Saved songs and playlists</figcaption>
                             </figure>
                         </div>
                         <p class="project-tech-label">Features</p>
                         <ul class="project-features">
+                            <li>Import songs from device storage and Google Drive using the Google Drive API</li>
+                            <li>Store imported songs locally for offline playback</li>
                             <li>Searchable music library, playlists, saved songs, and listening history</li>
                             <li>Playback with seeking, 10-second skips, shuffle, and repeat</li>
-                            <li>Background playback, media notifications, and automatic artwork and metadata extraction</li>
-                            <li>Local storage and imports from device storage or Google Drive</li>
+                            <li>Background playback with media notifications</li>
+                            <li>Automatic extraction of song metadata and album artwork</li>
+                            <li>Custom UI designed specifically for MusicCafe</li>
                         </ul>
-                        <p class="project-status">Early working prototype.</p>
+                        <p class="project-tech-label">Planned features</p>
+                        <ul class="project-features">
+                            <li>Import songs directly from external links</li>
+                            <li>Share songs with other users</li>
+                        </ul>
+                        <p class="project-status">Status: Early working prototype. More features are planned.</p>
                         <p class="project-tech-label">Technologies</p>
                         <div class="project-techs">
                             <span>Kotlin</span><span>Android SDK</span><span>Jetpack Compose</span><span>Material 3</span><span>Google Drive REST API</span><span>Google OAuth</span><span>MediaPlayer</span><span>Gradle</span>
                         </div>
                         <a class="project-repo" href="https://github.com/EveryTachyon/MusicCafe" target="_blank" rel="noreferrer">View MusicCafe on GitHub <span aria-hidden="true">↗</span></a>
+                    </div>
+                </details>
+                <details class="entry featured-project wynncraft-project" open>
+                    <summary><span class="entry-name">Wynncraft Atlas</span><span class="entry-icon" aria-hidden="true"></span></summary>
+                    <div class="entry-details">
+                        <p>Wynncraft Atlas brings together a Wynncraft item database, character build planner, and crafting optimizer, powered by Wynncraft API data and custom backend services.</p>
+                        <div class="project-gallery project-gallery--wide">
+                            <figure>
+                                <button class="project-image-button" type="button" data-image-view aria-label="View Wynncraft item database screenshot larger">
+                                    <img src="assets/wynncraft-atlas-items.png" alt="Wynncraft Atlas item database with search, filters, and item cards">
+                                </button>
+                            </figure>
+                            <figure>
+                                <button class="project-image-button" type="button" data-image-view aria-label="View Wynncraft character build screenshot larger">
+                                    <img src="assets/wynncraft-atlas-character-build.png" alt="Wynncraft Atlas character build planner with equipment slots and optimizer">
+                                </button>
+                            </figure>
+                            <figure>
+                                <button class="project-image-button" type="button" data-image-view aria-label="View Wynncraft crafting database screenshot larger">
+                                    <img src="assets/wynncraft-atlas-crafting.png" alt="Wynncraft Atlas crafting recipe database">
+                                </button>
+                            </figure>
+                            <figure>
+                                <button class="project-image-button" type="button" data-image-view aria-label="View Wynncraft item crafting screenshot larger">
+                                    <img src="assets/wynncraft-atlas-item-craft.png" alt="Wynncraft Atlas item crafting optimizer with recipe and ingredient slots">
+                                </button>
+                            </figure>
+                        </div>
+                        <p class="project-tech-label">Key features</p>
+                        <ul class="project-features">
+                            <li>Search and filter thousands of items by type, level, rarity, and identification stats</li>
+                            <li>Plan equipment across nine slots, manage skill points, and optimize builds</li>
+                            <li>Browse crafting recipes and calculate ingredient combinations</li>
+                        </ul>
+                        <p class="project-tech-label">Summary</p>
+                        <p>I designed and developed the application independently, including its frontend, backend, API integration, data processing, and deployment configuration. I also built a Rust optimization service integrated with the Node.js backend for complex gear and crafting calculations.</p>
+                        <p class="project-tech-label">Technologies</p>
+                        <div class="project-techs">
+                            <span>Rust</span><span>JavaScript</span><span>Node.js</span><span>HTML</span><span>CSS</span><span>Axum</span><span>Tokio</span><span>Serde</span><span>Docker</span><span>Docker Compose</span>
+                        </div>
+                        <a class="project-repo" href="https://github.com/EveryTachyon/Wynncraft-cafe" target="_blank" rel="noreferrer">View Wynncraft Atlas on GitHub <span aria-hidden="true">↗</span></a>
                     </div>
                 </details>
             </div>
