@@ -37,3 +37,26 @@ document.querySelectorAll("[data-search-input]").forEach((input) => {
     input.addEventListener("input", updateResults);
     updateResults();
 });
+
+const imageViewer = document.querySelector("[data-image-viewer]");
+
+if (imageViewer instanceof HTMLDialogElement) {
+    const viewerImage = imageViewer.querySelector("img");
+    const closeButton = imageViewer.querySelector("[data-image-viewer-close]");
+
+    document.querySelectorAll("[data-image-view]").forEach((button) => {
+        button.addEventListener("click", () => {
+            const image = button.querySelector("img");
+            if (!(image instanceof HTMLImageElement) || !(viewerImage instanceof HTMLImageElement)) return;
+
+            viewerImage.src = image.src;
+            viewerImage.alt = image.alt;
+            imageViewer.showModal();
+        });
+    });
+
+    closeButton.addEventListener("click", () => imageViewer.close());
+    imageViewer.addEventListener("click", (event) => {
+        if (event.target === imageViewer) imageViewer.close();
+    });
+}

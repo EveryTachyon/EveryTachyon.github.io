@@ -41,12 +41,40 @@
                 <details class="entry">
                     <summary><span class="entry-number">01</span><span class="entry-name">MusicCafe</span><span class="entry-icon" aria-hidden="true">+</span></summary>
                     <div class="entry-details">
-                        <p>Androidi muusikarakendus, mis võimaldab kasutajatel muusikat toetatud allikatest alla laadida ja seda hiljem ilma internetiühenduseta kuulata.</p>
-                        <p class="project-tech-label">Tehnoloogiad</p>
-                        <div class="project-techs">
-                            <span>Kotlin</span><span>Jetpack Compose</span><span>Material 3</span><span>Android SDK</span><span>Gradle</span>
+                        <p>MusicCafe is a personal Android music player built with Kotlin and Jetpack Compose. It helps users manage a local music library, import audio from device storage or Google Drive, and listen offline.</p>
+                        <p class="project-tech-label">Screenshots</p>
+                        <div class="project-gallery">
+                            <figure>
+                                <button class="project-image-button" type="button" data-image-view aria-label="View song selection screenshot larger">
+                                    <img src="assets/musiccafe-song-selection.png" alt="MusicCafe song selection screen with search and added songs">
+                                </button>
+                                <figcaption>Importing songs from device storage</figcaption>
+                            </figure>
+                            <figure>
+                                <button class="project-image-button" type="button" data-image-view aria-label="View library screenshot larger">
+                                    <img src="assets/musiccafe-library.png" alt="MusicCafe library with saved songs and playlist creation">
+                                </button>
+                                <figcaption>Saved songs and playlists</figcaption>
+                            </figure>
                         </div>
-                        <a class="project-repo" href="https://github.com/EveryTachyon/MusicCafe" target="_blank" rel="noreferrer">Ava GitHubis <span aria-hidden="true">↗</span></a>
+                        <p class="project-tech-label">My contribution</p>
+                        <p>I independently developed the Android app, including its interface, music playback, file importing, and Google Drive integration.</p>
+                        <p class="project-tech-label">Features</p>
+                        <ul class="project-features">
+                            <li>Local music library with search and filtering</li>
+                            <li>Import from device storage and Google Drive</li>
+                            <li>Playback controls for play/pause, seeking, and 10-second skips</li>
+                            <li>Shuffle and repeat modes, playlists, and saved songs</li>
+                            <li>Recently played history and background playback with media notifications</li>
+                            <li>Automatic album artwork and audio metadata extraction</li>
+                            <li>Local storage for playlists, imported songs, and listening history</li>
+                        </ul>
+                        <p class="project-tech-label">Technologies</p>
+                        <div class="project-techs">
+                            <span>Kotlin</span><span>Android SDK</span><span>Jetpack Compose</span><span>Material 3</span><span>Google Drive REST API</span><span>Google OAuth</span><span>MediaPlayer</span><span>Gradle</span>
+                        </div>
+                        <p class="project-status">Status: Early working prototype.</p>
+                        <a class="project-repo" href="https://github.com/EveryTachyon/MusicCafe" target="_blank" rel="noreferrer">View MusicCafe on GitHub <span aria-hidden="true">↗</span></a>
                     </div>
                 </details>
                 <details class="entry">
@@ -61,5 +89,9 @@
             </div>
         </main>
     </div>
+    <dialog class="image-lightbox" data-image-viewer aria-label="Screenshot viewer">
+        <button class="image-lightbox-close" type="button" data-image-viewer-close autofocus>Close <span aria-hidden="true">×</span></button>
+        <img src="" alt="">
+    </dialog>
 </body>
 </html>

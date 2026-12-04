@@ -39,20 +39,46 @@
             <p class="page-kicker home-feature-kicker">Featured project</p>
             <div class="featured-project-list">
                 <details class="entry featured-project" open>
-                    <summary><span class="entry-number"></span><span class="entry-name">MusicCafe</span><span class="entry-icon" aria-hidden="true"></span></summary>
+                    <summary><span class="entry-name">MusicCafe</span><span class="entry-icon" aria-hidden="true"></span></summary>
                     <div class="entry-details">
-                        <p>Androidi muusikarakendus, mis võimaldab kasutajatel muusikat toetatud allikatest alla laadida ja seda hiljem ilma internetiühenduseta kuulata.</p>
-                        <p class="project-tech-label">Tehnoloogiad</p>
-                        <div class="project-techs">
-                            <span>Kotlin</span><span>Jetpack Compose</span><span>Material 3</span><span>Android SDK</span><span>Gradle</span>
+                        <p>MusicCafe is a personal Android music player I built with Kotlin and Jetpack Compose. It supports a local music library, imports from device storage and Google Drive, and offline playback.</p>
+                        <div class="project-gallery">
+                            <figure>
+                                <button class="project-image-button" type="button" data-image-view aria-label="View song selection screenshot larger">
+                                    <img src="assets/musiccafe-song-selection.png" alt="MusicCafe song selection screen with search and added songs">
+                                </button>
+                                <figcaption>Importing songs from device storage</figcaption>
+                            </figure>
+                            <figure>
+                                <button class="project-image-button" type="button" data-image-view aria-label="View library screenshot larger">
+                                    <img src="assets/musiccafe-library.png" alt="MusicCafe library with saved songs and playlist creation">
+                                </button>
+                                <figcaption>Saved songs and playlists</figcaption>
+                            </figure>
                         </div>
-                        <a class="project-repo" href="https://github.com/EveryTachyon/MusicCafe" target="_blank" rel="noreferrer">Ava GitHubis <span aria-hidden="true">↗</span></a>
+                        <p class="project-tech-label">Features</p>
+                        <ul class="project-features">
+                            <li>Searchable music library, playlists, saved songs, and listening history</li>
+                            <li>Playback with seeking, 10-second skips, shuffle, and repeat</li>
+                            <li>Background playback, media notifications, and automatic artwork and metadata extraction</li>
+                            <li>Local storage and imports from device storage or Google Drive</li>
+                        </ul>
+                        <p class="project-status">Early working prototype.</p>
+                        <p class="project-tech-label">Technologies</p>
+                        <div class="project-techs">
+                            <span>Kotlin</span><span>Android SDK</span><span>Jetpack Compose</span><span>Material 3</span><span>Google Drive REST API</span><span>Google OAuth</span><span>MediaPlayer</span><span>Gradle</span>
+                        </div>
+                        <a class="project-repo" href="https://github.com/EveryTachyon/MusicCafe" target="_blank" rel="noreferrer">View MusicCafe on GitHub <span aria-hidden="true">↗</span></a>
                     </div>
                 </details>
             </div>
         </main>
 
     </div>
+    <dialog class="image-lightbox" data-image-viewer aria-label="Screenshot viewer">
+        <button class="image-lightbox-close" type="button" data-image-viewer-close autofocus>Close <span aria-hidden="true">×</span></button>
+        <img src="" alt="">
+    </dialog>
     <script>
         const copyEmailButton = document.querySelector("[data-copy-email]");
         const copyEmailStatus = document.querySelector("[data-copy-status]");
