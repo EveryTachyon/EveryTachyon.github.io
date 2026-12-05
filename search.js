@@ -40,22 +40,21 @@ document.querySelectorAll("[data-search-input]").forEach((input) => {
 
 const imageViewer = document.querySelector("[data-image-viewer]");
 
-if (imageViewer instanceof HTMLDialogElement) {
-    const viewerImage = imageViewer.querySelector("img");
+if (imageViewer && typeof imageViewer.showModal === "function") {
+    const viewerImage = imageViewer.querySelector("[data-image-viewer-image]");
     const closeButton = imageViewer.querySelector("[data-image-viewer-close]");
 
-    document.querySelectorAll("[data-image-view]").forEach((button) => {
-        button.addEventListener("click", () => {
-            const image = button.querySelector("img");
-            if (!(image instanceof HTMLImageElement) || !(viewerImage instanceof HTMLImageElement)) return;
+    document.addEventListener("click", (event) => {
+        const trigger = event.target instanceof Element ? event.target.closest("[data-image-view]") : null;
+        const image = trigger && trigger.querySelector("img");
+        if (!image || !viewerImage) return;
 
-            viewerImage.src = image.src;
-            viewerImage.alt = image.alt;
-            imageViewer.showModal();
-        });
+        viewerImage.src = image.src;
+        viewerImage.alt = image.alt;
+        imageViewer.showModal();
     });
 
-    closeButton.addEventListener("click", () => imageViewer.close());
+    if (closeButton) closeButton.addEventListener("click", () => imageViewer.close());
     imageViewer.addEventListener("click", (event) => {
         if (event.target === imageViewer) imageViewer.close();
     });

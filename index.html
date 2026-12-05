@@ -8,6 +8,7 @@
     <meta name="description" content="Projects and experiments by EveryTachyon.">
     <title>EveryTachyon</title>
     <link rel="stylesheet" href="background.css">
+    <script src="search.js" defer></script>
 </head>
 <body>
     <div class="page-shell">
@@ -129,21 +130,23 @@
     </div>
     <dialog class="image-lightbox" data-image-viewer aria-label="Screenshot viewer">
         <button class="image-lightbox-close" type="button" data-image-viewer-close autofocus>Close <span aria-hidden="true">×</span></button>
-        <img src="" alt="">
+        <img data-image-viewer-image src="" alt="">
     </dialog>
     <script>
         const copyEmailButton = document.querySelector("[data-copy-email]");
         const copyEmailStatus = document.querySelector("[data-copy-status]");
 
-        copyEmailButton.addEventListener("click", async () => {
-            try {
-                await navigator.clipboard.writeText("everytachyon@gmail.com");
-                copyEmailStatus.textContent = "Email address copied";
-                copyEmailButton.textContent = "Copied";
-            } catch {
-                copyEmailStatus.textContent = "Could not copy email address";
-            }
-        });
+        if (copyEmailButton && copyEmailStatus) {
+            copyEmailButton.addEventListener("click", async () => {
+                try {
+                    await navigator.clipboard.writeText("everytachyon@gmail.com");
+                    copyEmailStatus.textContent = "Email address copied";
+                    copyEmailButton.textContent = "Copied";
+                } catch {
+                    copyEmailStatus.textContent = "Could not copy email address";
+                }
+            });
+        }
     </script>
 </body>
 </html>
