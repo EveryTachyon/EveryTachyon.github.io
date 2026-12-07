@@ -1,0 +1,18 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Open portfolio",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"start",
+				"",
+				"index.html"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
