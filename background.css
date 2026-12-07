@@ -245,7 +245,7 @@ nav {
     padding: 7px;
     background: #203754;
     color: #f2f6ff;
-    font-size: 10px;
+    font-size: 11px;
     font-weight: 700;
     text-transform: uppercase;
     text-align: center;
@@ -256,7 +256,7 @@ nav {
     margin: 0;
     padding: 6px 9px;
     color: #167ac2;
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 700;
     line-height: 1.6;
 }
@@ -287,15 +287,15 @@ nav {
     place-items: center;
     background: #203754;
     color: #f2f6ff;
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 700;
 }
 
 .cv-event-details { display: grid; gap: 3px; padding: 5px 8px; }
 
-.cv-event-name { color: #167ac2; font-size: 12px; font-weight: 700; line-height: 1.5; }
+.cv-event-name { color: #167ac2; font-size: 14px; font-weight: 700; line-height: 1.5; }
 
-.cv-event-role { color: #365b79; font-size: 10px; text-transform: uppercase; }
+.cv-event-role { color: #365b79; font-size: 11px; text-transform: uppercase; }
 
 .search-box {
     width: min(460px, 100%);
@@ -684,8 +684,8 @@ footer span { color: #ffad8e; }
     .cv-section { padding: 9px; }
     .cv-section-title { font-size: 17px; }
     .cv-skill-groups > div { grid-template-columns: 112px minmax(0, 1fr); }
-    .cv-skill-groups dt { font-size: 9px; }
-    .cv-skill-groups dd { padding-inline: 6px; font-size: 11px; }
+    .cv-skill-groups dt { font-size: 10px; }
+    .cv-skill-groups dd { padding-inline: 6px; font-size: 13px; }
     .cv-events li { grid-template-columns: 58px minmax(0, 1fr); }
     .game-entry summary { grid-template-columns: 24px 44px minmax(0, 1fr) auto; gap: 10px; }
     .game-art-placeholder { width: 44px; height: 44px; }
